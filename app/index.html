@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget Planner</title>
+<meta name="description" content="HomeLedger: a household budget site for the Marlowe family — a November budget, every expense, bills, savings goals and six-month reports, all working in the browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Ctext x='16' y='23' font-size='19' font-family='sans-serif' font-weight='bold' fill='%23fbbf24' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">H</span><span class="brand-name">HomeLedger</span><span class="brand-sub">the Marlowe household budget</span></a>
+    <nav id="nav" class="nav" aria-label="Sections"></nav>
+  </div>
+</header>
+<main class="wrap" id="view"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>HomeLedger</strong> — a household budget planner for the fictional Marlowe family.
+    Figures are a realistic example month, November 2026; nothing here is any real family's money.</p>
+    <p>All data lives in this site's own files and in your browser (edits are saved locally).
+    <span id="year"></span> · <a href="#/reports">Reports &amp; tips</a></p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
